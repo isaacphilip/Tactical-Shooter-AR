@@ -20,6 +20,7 @@ Game progression details, weapons shop unlocks, credits, and historical score re
 
 SharedPreferences: Data is stored locally using standard Android SharedPreferences.
 Data Erasure: You can wipe this local data at any time via the "RESET SYSTEM STATUS" button on the main menu of the Application.
+This app is committed to follow the Play Families policy.
 5. REVISIONS TO THIS PRIVACY POLICY
 We may update this Privacy Policy from time to time. Any changes will be reflected inside the Application's settings screen. Your continued use of the Application after changes are posted constitutes your acceptance of the updated terms.
 
