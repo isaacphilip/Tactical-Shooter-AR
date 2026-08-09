@@ -1,0 +1,27 @@
+PRIVACY POLICY - TACTICAL SHOOTER AR
+Last Updated: August 9, 2026
+
+1. OVERVIEW
+Tactical Shooter AR (the "Application") values player privacy. This application functions entirely offline. No user data, game statistics, or sensory logs are uploaded, transmitted, or shared with external servers or third parties.
+
+2. CAMERA PERMISSION
+This application requires camera access to process video frames in real-time for augmented reality feature mapping.
+
+Local Processing: All camera frames are analyzed locally on-device for corner and boundary detection (to place enemy targets in the physical space).
+No Recording/Transmission: Video streams are handled instantly in volatile memory and are immediately discarded. No video feeds, images, or camera data are recorded, stored, or transmitted off the device.
+3. SENSOR & DEVICE DATA
+Device sensors (specifically the gyroscope and accelerometer) are accessed in real-time:
+
+Aiming Mechanics: Gyroscope data is read to compute user aiming movements and panning rotations relative to targets.
+Step Detection: Accelerometer measurements are utilized to track physical step counts for sector translation and progression.
+No Logging: All sensor inputs are processed locally in real-time and are never stored, logged, or sent to external servers.
+4. LOCAL STORAGE
+Game progression details, weapons shop unlocks, credits, and historical score records are saved directly on the device's local storage:
+
+SharedPreferences: Data is stored locally using standard Android SharedPreferences.
+Data Erasure: You can wipe this local data at any time via the "RESET SYSTEM STATUS" button on the main menu of the Application.
+5. REVISIONS TO THIS PRIVACY POLICY
+We may update this Privacy Policy from time to time. Any changes will be reflected inside the Application's settings screen. Your continued use of the Application after changes are posted constitutes your acceptance of the updated terms.
+
+6. CONTACT
+For questions or support regarding this privacy policy, please contact system administration offline.
